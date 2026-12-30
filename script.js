@@ -9,7 +9,7 @@ const portfolio1 = {
 
     embed: "https://www.canva.com/design/DAHe0MR3yIM/PqebJ8M2PYDz_7-gwg2azA/view?embed",
 
-    share: "https://www.canva.com/design/DAHe0MR3yIM/n53JaMVMBS_LvPp2Tne3Ag/edit"
+    share: "https://www.canva.com/design/DAHe0MR3yIM/n53JaMVMBS_LvPp2Tne3Ag/view"
 };
 
 
