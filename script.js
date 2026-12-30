@@ -5,7 +5,7 @@
 
 // PORTFOLIO 01
 const portfolio1 = {
-    title: "Canva Portfolio 01",
+    title: "Silver Click - Safe Online Shopping",
 
     embed: "https://www.canva.com/design/DAHe0MR3yIM/PqebJ8M2PYDz_7-gwg2azA/view?embed",
 
@@ -15,7 +15,7 @@ const portfolio1 = {
 
 // PORTFOLIO 02
 const portfolio2 = {
-    title: "Canva Portfolio 02",
+    title: "Silver Click - Guidebook",
 
     embed: "https://www.canva.com/design/DAHe0efhQuE/FYKYdRU-TDLXo3GEw0dBqw/view?embed",
 
@@ -44,17 +44,14 @@ const popupTitle = document.getElementById("popupTitle");
 
 function openPopup(portfolio) {
 
-    if (
-        !portfolio.embed.startsWith("https://www.canva.com/design/DAHe0efhQuE/FYKYdRU-TDLXo3GEw0dBqw/view?embed") ||
-        !portfolio.share.startsWith("https://www.canva.com/design/DAHe0efhQuE/Wp-dnAB1v37Rj7zfQqgXFA/edit")
-    )
-
     popupTitle.textContent = portfolio.title;
 
     canvaFrame.src = portfolio.embed;
+
     canvaTab.href = portfolio.share;
 
     popup.classList.add("active");
+
     popup.setAttribute("aria-hidden", "false");
 
     document.body.style.overflow = "hidden";
@@ -70,6 +67,7 @@ function openPopup(portfolio) {
 function closePopup() {
 
     popup.classList.remove("active");
+
     popup.setAttribute("aria-hidden", "true");
 
     canvaFrame.src = "about:blank";
@@ -92,7 +90,7 @@ portfolioButtons.forEach(function(button) {
             openPopup(portfolio1);
         }
 
-        if (number === "2") {
+        else if (number === "2") {
             openPopup(portfolio2);
         }
 
@@ -137,4 +135,4 @@ document.addEventListener("keydown", function(event) {
 });
 
 
-console.log("NOt sure website loaded successfully!");
+console.log("Silver Click website loaded successfully!");
