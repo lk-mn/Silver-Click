@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOt sure | Personal Space</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- PROFILE -->
+        <section class="profile">
+
+            <div class="avatar">N</div>
+
+            <h1>NOt sure</h1>
+
+            <p>Welcome to my little space.</p>
+
+        </section>
+
+
+        <!-- PORTFOLIO BUTTONS -->
+        <section class="links">
+
+            <button class="portfolio-btn" data-portfolio="1">
+                <span>Canva Portfolio 01</span>
+                <span class="arrow">↗</span>
+            </button>
+
+            <button class="portfolio-btn" data-portfolio="2">
+                <span>Canva Portfolio 02</span>
+                <span class="arrow">↗</span>
+            </button>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            © 2026 NOt sure. All rights reserved.
+        </footer>
+
+    </main>
+
+
+    <!-- PORTFOLIO POPUP -->
+    <div class="popup" id="portfolioPopup" aria-hidden="true">
+
+        <div class="popup-content">
+
+            <div class="popup-header">
+
+                <h2 id="popupTitle">My Portfolio</h2>
+
+                <button id="closePortfolio" class="close">
+                    &times;
+                </button>
+
+            </div>
+
+            <div class="viewer">
+
+                <iframe
+                    id="canvaFrame"
+                    title="Canva Portfolio"
+                    src="about:blank"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+            <div class="popup-footer">
+
+                <a id="openCanvaTab" href="#" target="_blank"
+                   rel="noopener noreferrer">
+                    Open in Canva ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
