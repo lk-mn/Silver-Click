@@ -1,4 +1,322 @@
 
+
+/* =========================
+   BASIC SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F7F7F2;
+    color: #252B30;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.container {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 50px 20px 25px;
+}
+
+
+/* =========================
+   PROFILE
+========================= */
+
+.profile {
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+
+    object-fit: contain;
+
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.profile h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+
+    color: #176B78;
+
+    margin-bottom: 10px;
+}
+
+.profile p {
+    font-size: 14px;
+    color: #858B8B;
+}
+
+.accent-line {
+    width: 45px;
+    height: 4px;
+
+    background: #F5C928;
+
+    border-radius: 10px;
+
+    margin: 22px auto 0;
+}
+
+
+/* =========================
+   PORTFOLIO BUTTONS
+========================= */
+
+.links {
+    width: 100%;
+    max-width: 430px;
+
+    margin-top: 35px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    animation: fadeIn 1s ease;
+}
+
+.portfolio-btn {
+    width: 100%;
+    padding: 20px 22px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #FFFFFF;
+    color: #252B30;
+
+    border: 1px solid #E5E8E3;
+    border-radius: 12px;
+
+    text-align: left;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.portfolio-btn small {
+    display: block;
+
+    font-size: 10px;
+    letter-spacing: 1.5px;
+
+    color: #176B78;
+
+    margin-bottom: 7px;
+}
+
+.portfolio-btn strong {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.portfolio-btn:hover {
+    border-color: #176B78;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(23, 107, 120, 0.08);
+}
+
+.arrow {
+    font-size: 23px;
+    color: #176B78;
+
+    transition: 0.3s ease;
+}
+
+.portfolio-btn:hover .arrow {
+    color: #E5B900;
+    transform: translate(3px, -3px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    margin-top: auto;
+    padding-top: 55px;
+
+    text-align: center;
+
+    color: #929895;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+footer span {
+    font-size: 11px;
+    color: #B0B4AF;
+}
+
+
+/* =========================
+   POPUP
+========================= */
+
+.popup {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(20, 35, 38, 0.65);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    z-index: 100;
+}
+
+.popup.active {
+    display: flex;
+}
+
+.popup-content {
+    width: 100%;
+    max-width: 950px;
+
+    background: #F7F7F2;
+    border-radius: 14px;
+    padding: 20px;
+
+    animation: fadeIn 0.3s ease;
+}
+
+.popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 15px;
+}
+
+.popup-header h2 {
+    font-size: 19px;
+    color: #176B78;
+}
+
+.close {
+    border: none;
+    background: transparent;
+
+    font-size: 27px;
+    cursor: pointer;
+
+    color: #555;
+}
+
+.viewer {
+    width: 100%;
+    height: 65vh;
+
+    background: #EDEFE9;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.viewer iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.popup-footer {
+    text-align: right;
+    margin-top: 15px;
+}
+
+.popup-footer a {
+    color: #176B78;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.popup-footer a:hover {
+    color: #C49D00;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    .logo {
+        width: 125px;
+        height: 125px;
+    }
+
+    .profile h1 {
+        font-size: 27px;
+    }
+
+    .links {
+        max-width: 100%;
+    }
+
+    .portfolio-btn {
+        padding: 18px;
+    }
+
+    .viewer {
+        height: 60vh;
+    }
+
+    .popup-content {
+        padding: 15px;
+    }
+
+}
 /* =========================
    BASIC SETTINGS
 ========================= */
