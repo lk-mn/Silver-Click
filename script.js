@@ -5,7 +5,7 @@
 
 // PORTFOLIO 01
 const portfolio1 = {
-    title: "Silver Click - Safe Online Shopping",
+    title: "Silver Click - Reminder Card",
 
     embed: "https://www.canva.com/design/DAHe0MR3yIM/PqebJ8M2PYDz_7-gwg2azA/view?embed",
 
